@@ -1,0 +1,277 @@
+@charset "UTF-8";
+
+/* 共通部分
+------------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
+  color: #333333;
+  line-height: 1.8;
+  background-color: #ffffff;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.container {
+  width: 90%;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+/* ヘッダー(メインビジュアル)
+------------------------------- */
+.hero {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.hero-image {
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+}
+
+/* イントロダクション・円形ナビ
+------------------------------- */
+.intro {
+  padding: 48px 0 56px;
+  text-align: center;
+}
+
+.intro-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #222222;
+}
+
+.intro-text {
+  font-size: 14px;
+  margin-bottom: 32px;
+}
+
+.project-brand {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 28px;
+}
+
+.logo-box {
+  display: inline-block;
+  border: 2px solid #222222;
+  border-radius: 6px;
+  padding: 2px 10px;
+  margin-right: 4px;
+  font-weight: bold;
+}
+
+.circle-nav {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.circle-link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background-color: #c8161d;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+  line-height: 1.4;
+  text-align: center;
+  transition: background-color 0.3s;
+}
+
+.circle-link:hover {
+  background-color: #9e1016;
+}
+
+/* 各セクション(バナー+3つの特徴リスト)
+------------------------------- */
+.feature-section {
+  padding-bottom: 48px;
+}
+
+.section-banner {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto 40px;
+  font-size: 1rem;
+  font-weight: normal;
+}
+
+.banner-image {
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+}
+
+.feature-item {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 36px;
+}
+
+.feature-image {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.feature-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #222222;
+}
+
+.feature-text {
+  font-size: 14px;
+}
+
+/* 締めくくりメッセージバナー
+------------------------------- */
+.closing-banner {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.closing-image {
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+}
+
+/* フッター
+------------------------------- */
+.footer-dark {
+  background-color: #000000;
+  color: #ffffff;
+  text-align: center;
+  padding: 56px 16px;
+}
+
+.footer-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 24px;
+}
+
+.footer-text {
+  font-size: 14px;
+  line-height: 2;
+}
+
+.footer-brand {
+  background-color: #ffffff;
+  text-align: center;
+  padding: 40px 16px 48px;
+}
+
+.footer-logo {
+  display: inline-block;
+  font-size: 32px;
+  font-weight: bold;
+  color: #111111;
+  border: 4px solid #111111;
+  border-radius: 14px;
+  padding: 6px 28px;
+  line-height: 1.2;
+}
+
+.footer-sub {
+  font-size: 18px;
+  font-weight: bold;
+  color: #111111;
+  margin-top: 8px;
+}
+
+/* PC表示
+------------------------------- */
+@media (min-width: 800px) {
+  .intro {
+    padding: 64px 0 72px;
+  }
+
+  .intro-title {
+    font-size: 24px;
+  }
+
+  .intro-text {
+    font-size: 15px;
+  }
+
+  .circle-nav {
+    gap: 32px;
+  }
+
+  .circle-link {
+    width: 140px;
+    height: 140px;
+    font-size: 16px;
+  }
+
+  .feature-section {
+    padding-bottom: 64px;
+  }
+
+  .section-banner {
+    margin-bottom: 56px;
+  }
+
+  .feature-item {
+    flex-direction: row;
+    align-items: center;
+    gap: 32px;
+    margin-bottom: 44px;
+  }
+
+  .feature-image {
+    width: 36%;
+    flex: 0 0 36%;
+  }
+
+  .feature-body {
+    flex: 1;
+  }
+
+  .feature-title {
+    font-size: 20px;
+  }
+
+  .feature-text {
+    font-size: 15px;
+  }
+
+  .footer-dark {
+    padding: 72px 20px;
+  }
+
+  .footer-title {
+    font-size: 32px;
+  }
+
+  .footer-logo {
+    font-size: 44px;
+    padding: 8px 40px;
+  }
+}
