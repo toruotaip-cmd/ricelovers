@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://toruotaip-cmd.github.io/ricelovers/sitemap.xml
